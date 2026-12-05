@@ -77,7 +77,13 @@
         "mCloudCef.exe",
         "cloudBackupDisk.exe",
         "cloudSyncDisk.exe",
-        "索尼精选Hi-Res音乐.exe"
+        "索尼精选Hi-Res音乐.exe",
+        "360se.exe",
+        "360chrome.exe",
+        "360chromeie.exe",
+        "QQBrowser.exe",
+        "SogouExplorer.exe",
+        "UCBrowser.exe"
       ]
     }
   ]
