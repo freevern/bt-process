@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "package_name": [
+        "com.bittorrent.client",
+        "com.bittorrent.client.pro",
+        "com.utorrent.client",
+        "com.utorrent.client.pro",
+        "com.delphicoder.flud",
+        "com.delphicoder.flud.paid",
+        "org.proninyaroslav.libretorrent",
+        "com.biglybt.android.client"
+      ]
+    }
+  ]
+}
