@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - bt-process.json
+      - direct-apps.json
       - bt-android.json
       - .github/workflows/compile.yml
   workflow_dispatch:
@@ -30,9 +30,10 @@ jobs:
           tar -xzf sing-box.tar.gz
       - name: Compile and publish
         run: |
-          "$RUNNER_TEMP/sing-box-1.14.7-linux-amd64/sing-box" rule-set compile --output bt-process.srs bt-process.json
+          "$RUNNER_TEMP/sing-box-1.14.7-linux-amd64/sing-box" rule-set compile --output direct-apps.srs direct-apps.json
+          cp direct-apps.srs bt-process.srs
           "$RUNNER_TEMP/sing-box-1.14.7-linux-amd64/sing-box" rule-set compile --output bt-android.srs bt-android.json
-          git add bt-process.srs bt-android.srs
+          git add direct-apps.srs bt-process.srs bt-android.srs
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
