@@ -29,17 +29,6 @@
         "QuarkCloudDrive.exe",
         "115.exe"
       ]
-    },
-    {
-      "process_name": [
-        "Weixin.exe",
-        "WeChat.exe",
-        "QQ.exe",
-        "TIM.exe",
-        "DingTalk.exe",
-        "WXWork.exe",
-        "Feishu.exe"
-      ]
     }
   ]
 }
