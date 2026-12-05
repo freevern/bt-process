@@ -83,7 +83,11 @@
         "360chromeie.exe",
         "QQBrowser.exe",
         "SogouExplorer.exe",
-        "UCBrowser.exe"
+        "UCBrowser.exe",
+        "360chromex.exe",
+        "quark.exe",
+        "HuaweiBrowser.exe",
+        "SLBrowser.exe"
       ]
     }
   ]
