@@ -1,0 +1,38 @@
+name: Compile bt-process
+on:
+  push:
+    branches: [main]
+    paths:
+      - bt-process.json
+      - .github/workflows/compile.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compile-bt-process
+  cancel-in-progress: false
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and verify sing-box 1.14.7
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -o sing-box.tar.gz https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64.tar.gz
+          echo 'f75e976ec0159c7d4734708d66247303a3f5c923614aa37c5764bfd82e57b97a  sing-box.tar.gz' | sha256sum --check
+          tar -xzf sing-box.tar.gz
+      - name: Compile and publish
+        run: |
+          "$RUNNER_TEMP/sing-box-1.14.7-linux-amd64/sing-box" rule-set compile --output bt-process.srs bt-process.json
+          git add bt-process.srs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Build bt-process.srs'
+          git push origin HEAD:main
