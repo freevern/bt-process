@@ -87,7 +87,23 @@
         "360chromex.exe",
         "quark.exe",
         "HuaweiBrowser.exe",
-        "SLBrowser.exe"
+        "SLBrowser.exe",
+        "2345explorer.exe",
+        "baidubrowser.exe",
+        "liebao.exe",
+        "Maxthon.exe",
+        "wps.exe",
+        "wpp.exe",
+        "et.exe",
+        "wpscloudsvr.exe",
+        "wemeetapp.exe"
+      ]
+    },
+    {
+      "process_path_regex": [
+        "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\903DB504\\.485230B1CBF54_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_a99ra4d2cbcxa\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$",
+        "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\1F8B0F94\\.122165AE053F_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_j2p0p5q0044a6\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$",
+        "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\36699Atelier39\\.forWin10_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_pke1vz55rvc1r\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$"
       ]
     }
   ]
