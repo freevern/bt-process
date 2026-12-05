@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "process_name": [
+        "qbittorrent.exe",
+        "BitComet.exe",
+        "BitComet_x64.exe",
+        "uTorrent.exe",
+        "BitTorrent.exe",
+        "transmission-qt.exe",
+        "transmission-daemon.exe",
+        "deluge.exe",
+        "deluged.exe",
+        "tixati.exe",
+        "BiglyBT.exe",
+        "Thunder.exe",
+        "ThunderPlatform.exe",
+        "DownloadSDKServer.exe",
+        "XLServicePlatform.exe",
+        "Xunlei.exe",
+        "Motrix.exe",
+        "aria2c.exe",
+        "fdm.exe",
+        "IDMan.exe",
+        "baidunetdisk.exe",
+        "baidunetdiskhost.exe",
+        "aDrive.exe",
+        "QuarkCloudDrive.exe",
+        "115.exe"
+      ]
+    }
+  ]
+}
