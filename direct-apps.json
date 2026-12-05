@@ -50,7 +50,32 @@
         "DingTalkRender.exe",
         "WXWork.exe",
         "WXWorkWeb.exe",
-        "Feishu.exe"
+        "Feishu.exe",
+        "qqlive.exe",
+        "QQLivePlayer.exe",
+        "QQLivePlayerHD.exe",
+        "QQLiveBrowser.exe",
+        "QQLiveBrowser2.exe",
+        "QQLiveServiceBrowser.exe",
+        "xdm-app.exe",
+        "QQLiveMini.exe",
+        "QQLiveService.exe",
+        "QQLiveLCService.exe",
+        "QQLiveX.exe",
+        "QyPlayer.exe",
+        "QyGeePlayer.exe",
+        "QyKernel.exe",
+        "QyMiniClient.exe",
+        "QiyiService.exe",
+        "QyDaemon.exe",
+        "BaiduNetdisk.exe",
+        "BaiduNetdiskHost.exe",
+        "BaiduNetdiskRender.exe",
+        "BaiduNetdiskUnite.exe",
+        "mCloudCef.exe",
+        "cloudBackupDisk.exe",
+        "cloudSyncDisk.exe",
+        "索尼精选Hi-Res音乐.exe"
       ]
     }
   ]
