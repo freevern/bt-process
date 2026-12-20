@@ -44,6 +44,18 @@
         "SunloginClient.exe",
         "ToDesk.exe",
         "ToDesk_Service.exe",
+        "OrayRemoteService.exe",
+        "OrayRemoteShell.exe",
+        "ToDesk_Lite.exe",
+        "ToDesk_Lite_x64.exe",
+        "GameViewer.exe",
+        "GameViewerService.exe",
+        "GameViewerServer.exe",
+        "GameViewerHealthd.exe",
+        "GameViewerLauncher.exe",
+        "uuyc-mux.exe",
+        "uuyc-cli.exe",
+        "AnyViewer.exe",
         "Weixin.exe",
         "WeChat.exe",
         "WeChatAppEx.exe",
@@ -105,7 +117,8 @@
       "process_path_regex": [
         "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\903DB504\\.485230B1CBF54_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_a99ra4d2cbcxa\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$",
         "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\1F8B0F94\\.122165AE053F_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_j2p0p5q0044a6\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$",
-        "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\36699Atelier39\\.forWin10_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_pke1vz55rvc1r\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$"
+        "(?i)^[a-z]:\\\\(?:[^\\\\]+\\\\)*WindowsApps\\\\36699Atelier39\\.forWin10_[0-9]+(?:\\.[0-9]+){3}_[a-z0-9]+_[^\\\\_]*_pke1vz55rvc1r\\\\(?:[^\\\\]+\\\\)*[^\\\\]+\\.exe$",
+        "(?i)^[a-z]:\\\\Program Files(?: \\(x86\\))?\\\\AnyViewer\\\\(?:RCClient|RCService|AVCore|ScreanCap|RCClinetLanuch)\\.exe$"
       ]
     }
   ]
